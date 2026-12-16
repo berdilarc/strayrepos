@@ -15,8 +15,14 @@ build-backend = "uv_build"
 
 [dependency-groups]
 dev = [
+    "pytest>=9.2.0",
     "ruff>=0.17.7",
 ]
+
+[tool.pytest]
+addopts = ["--import-mode=importlib"]
+strict = true
+testpaths = ["tests"]
 
 [tool.ruff.lint]
 extend-select = ["ANN"]
