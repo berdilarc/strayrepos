@@ -28,3 +28,6 @@ testpaths = ["tests"]
 
 [tool.ruff.lint]
 extend-select = ["ANN"]
+
+[tool.uv]
+required-version = ">=0.13,<0.14"
