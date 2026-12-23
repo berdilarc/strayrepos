@@ -1,7 +1,7 @@
 [project]
 name = "strayrepos"
 version = "0.1.0"
-description = "Find the git repos in a folder that need attention."
+description = "Find the git repos in a directory that need attention."
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = []
